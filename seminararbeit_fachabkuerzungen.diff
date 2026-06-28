@@ -1,0 +1,31 @@
+--- /mnt/data/seminararbeit_volltext_abkuerzungen_ergaenzt.tex	2026-06-28 17:24:59.527130692 +0000
++++ /mnt/data/seminararbeit_volltext_fachabkuerzungen.tex	2026-06-28 17:26:18.499924559 +0000
+@@ -68,28 +68,16 @@
+ \section*{Abkürzungsverzeichnis}
+ \addcontentsline{toc}{section}{Abkürzungsverzeichnis}
+ \begin{description}[leftmargin=3cm,style=nextline]
+-\item[Abs.] Absatz
+-\item[ca.] circa
+ \item[DIN] Deutsches Institut für Normung
+-\item[Dr. des.] Doktor designatus
+-\item[et al.] et alii/et aliae, deutsch: und andere
+-\item[FOM] Hochschule für Oekonomie \& Management
+-\item[Hrsg.] Herausgeberin/Herausgeber
+ \item[INSA] Informationssystem Nahverkehr Sachsen-Anhalt
+-\item[IÖR] Institut für ökologische Raumentwicklung
+ \item[KI] Künstliche Intelligenz
+-\item[Nr.] Nummer
+-\item[O. J.] ohne Jahr
+ \item[ÖPNV] Öffentlicher Personennahverkehr
+ \item[PBefG] Personenbeförderungsgesetz
+ \item[R] Statistiksoftware und Programmiersprache R
+-\item[S.] Seite
+ \item[S-Bahn] Stadtschnellbahn
+ \item[S-Bf.] S-Bahnhof
+ \item[SPNV] Schienenpersonennahverkehr
+-\item[TU] Technische Universität
+ \item[UN] Vereinte Nationen
+-\item[Vgl.] Vergleiche
+ \item[ViP] Verkehrsbetrieb Potsdam
+ \item[WIVER] Wirksamkeit strategischer Verkehrsplanung und Verkehrspolitik
+ \end{description}
